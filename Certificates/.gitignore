@@ -1,0 +1,4 @@
+# The files of the release (RELEASE.sha256), which are too large for the repository.
+/CubicSteps-*.tar.xz
+/MoreTrees-*.tar.xz
+/Trees-*.trees
